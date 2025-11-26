@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Apostas</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Sistema de Apostas - Futebol</h1>
+
+<div class="container">
+
+    <label>Nome do Apostador:</label>
+    <input type="text" id="nome" placeholder="Ex: João">
+
+    <label>Placar apostado:</label>
+    <input type="text" id="placar" placeholder="Ex: 2x1">
+
+    <button onclick="registrarAposta()">Registrar Aposta</button>
+
+    <h2>Apostas Realizadas</h2>
+    <ul id="lista"></ul>
+
+    <h2>Finalizar Aposta</h2>
+    <label>Resultado oficial do jogo:</label>
+    <input type="text" id="resultado" placeholder="Ex: 2x1">
+
+    <button onclick="finalizar()">Finalizar e Ver Resultado</button>
+
+    <h2 id="ganhadorTitulo"></h2>
+    <p id="ganhador"></p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
